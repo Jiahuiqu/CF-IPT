@@ -1,0 +1,15 @@
+0 dark green and low
+1 yellowish green and low
+2 bright green and low
+3 green and tall
+4 brown and low
+5 deep blue and low
+6 varied and tall with white and gray buildings
+7 varied and tall with colorful buildings
+8 gray and flat
+9 gray and wide
+10 brown and low
+11 gray and low
+12 gray and low
+13 bright green and low
+14 red and low

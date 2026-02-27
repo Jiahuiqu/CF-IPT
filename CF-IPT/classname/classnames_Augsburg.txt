@@ -1,0 +1,7 @@
+0 Forest
+1 Residential Area
+2 Industrial Area
+3 Low Plants
+4 Allotment
+5 Commercial Area
+6 Water

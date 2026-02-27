@@ -1,0 +1,11 @@
+0 Trees
+1 Mostly grass
+2 Mixed Ground Surface
+3 Dirt and Sand
+4 Road
+5 Water
+6 Buildings Shadow
+7 Buildings
+8 Sidewalk
+9 Yellow Curb
+10 Cloth Panels

@@ -1,0 +1,6 @@
+0 green and tall
+1 varied and tall
+2 green and low
+3 gray and flat
+4 brown and low
+5 green and tall

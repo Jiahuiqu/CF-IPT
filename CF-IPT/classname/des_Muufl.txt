@@ -1,0 +1,22 @@
+0 appear dark green on the spectrum and have dense foliage.
+1 appears green on the spectrum and has a uniform turf surface.
+2 appears with varied colors on the spectrum and has an irregular combination of different materials.
+3 appear brown or beige on the spectrum and have a loose, granular surface texture.
+4 appears gray or asphalt-colored on the spectrum and has a smooth, solid surface with defined edges.
+5 appears blue or dark on the spectrum and has a reflective, fluid surface.
+6 appears dark on the spectrum and has an irregular shape corresponding to building outlines.
+7 appear with diverse colors on the spectrum and have solid structures with defined edges and geometric shapes.
+8 appears gray or light-colored on the spectrum and has a flat, even surface with sections.
+9 appears yellow on the spectrum and has a curved or linear shape with a smooth surface.
+10 appear with varied colors on the spectrum and have a fabric-like texture with folds or creases.
+0. Trees remain between a few meters to tens of meters tall and have extensive root systems.
+1. Mostly grass remain between a few centimeters to tens of centimeters tall and forms a continuous green coverage.
+2. Mixed Ground Surface varies in height from a few centimeters to several decimeters and has an uneven surface with different textures.
+3. Dirt and Sand remain usually below 50 centimeters in height and have a loose granular structure.
+4. Road remains at a relatively uniform elevation and has a smooth surface for vehicle passage.
+5. Water remains at a specific elevation level and can be in various forms like rivers, lakes, etc., and has a fluid and reflective surface.
+6. Buildings Shadow has no actual height and appears as dark areas on the ground corresponding to building outlines.
+7. Buildings remain as solid structures with various heights and have walls, roofs, and other components.
+8. Sidewalk remains slightly elevated from the road and has a flat and even surface.
+9. Yellow Curb remains as a painted line along the road edge and has a smooth and curved shape.
+10. Cloth Panels remain as pieces of fabric, and can be folded or spread out with various patterns and colors.

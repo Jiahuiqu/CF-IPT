@@ -1,0 +1,8 @@
+0 which show low visible light reflectance and high near-infrared reflectance due to dense vegetation, with significant topographic variation.
+1 which areas have complex spectral features from diverse building materials and colors, typically located in low-elevation, flat regions with uniformly distributed building heights.
+2 which feature high reflectance from metal rooftops and flat terrain with a mix of building heights.
+3 which exhibit lower near-infrared reflectance than forests and mainly exist in flat areas at low elevations.
+4 which low visible light reflectance except for slightly higher near-infrared reflectance and can be found at various elevations.
+5 which present spectral features influenced by crop types and growth stages, with relatively flat terrain and uniform vegetation distribution.
+6 which display diverse spectral features from various building materials and colors, located in low-elevation, flat areas with a wide range of building heights.
+7 which have low reflectance in visible and near-infrared light except for higher reflectance in blue and green bands, situated at different elevations but with flat surfaces.

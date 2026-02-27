@@ -1,0 +1,6 @@
+0 Trees
+1 Buildings
+2 Vineyard
+3 Roads
+4 Ground
+5 Woods
